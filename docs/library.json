@@ -1,0 +1,460 @@
+[
+  {
+    "id": "enders-game",
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "chapters": [
+      {
+        "title": "Third",
+        "words": 2123,
+        "path": "books/enders-game/001.html.enc",
+        "v": "0091dc4165bf"
+      },
+      {
+        "title": "Peter",
+        "words": 2026,
+        "path": "books/enders-game/002.html.enc",
+        "v": "5a182d5eb263"
+      },
+      {
+        "title": "Graff",
+        "words": 3194,
+        "path": "books/enders-game/003.html.enc",
+        "v": "3854fcf4b1ac"
+      },
+      {
+        "title": "Launch",
+        "words": 3197,
+        "path": "books/enders-game/004.html.enc",
+        "v": "86afebc97ca0"
+      },
+      {
+        "title": "Games",
+        "words": 5124,
+        "path": "books/enders-game/005.html.enc",
+        "v": "16ce50cc8557"
+      },
+      {
+        "title": "The Giant’s Drink",
+        "words": 3641,
+        "path": "books/enders-game/006.html.enc",
+        "v": "e35c1c2d06d0"
+      },
+      {
+        "title": "Salamander",
+        "words": 9883,
+        "path": "books/enders-game/007.html.enc",
+        "v": "674c52bdbd6b"
+      },
+      {
+        "title": "Rat",
+        "words": 6927,
+        "path": "books/enders-game/008.html.enc",
+        "v": "cd32458585be"
+      },
+      {
+        "title": "Locke and Demosthenes",
+        "words": 10756,
+        "path": "books/enders-game/009.html.enc",
+        "v": "45226870c3b3"
+      },
+      {
+        "title": "Dragon",
+        "words": 5826,
+        "path": "books/enders-game/010.html.enc",
+        "v": "b1afa91e6065"
+      },
+      {
+        "title": "Veni Vidi Vici",
+        "words": 8402,
+        "path": "books/enders-game/011.html.enc",
+        "v": "9962248fd7d3"
+      },
+      {
+        "title": "Bonzo",
+        "words": 8588,
+        "path": "books/enders-game/012.html.enc",
+        "v": "5599a9ab3708"
+      },
+      {
+        "title": "Valentine",
+        "words": 8614,
+        "path": "books/enders-game/013.html.enc",
+        "v": "178aa50f24fc"
+      },
+      {
+        "title": "Ender’s Teacher",
+        "words": 16248,
+        "path": "books/enders-game/014.html.enc",
+        "v": "e16c57b955bc"
+      },
+      {
+        "title": "Speaker for the Dead",
+        "words": 6214,
+        "path": "books/enders-game/015.html.enc",
+        "v": "e7a673f1d33d"
+      }
+    ],
+    "locked": true
+  },
+  {
+    "id": "enders-shadow",
+    "title": "Ender's Shadow",
+    "author": "Orson Scott Card",
+    "chapters": []
+  },
+  {
+    "id": "dark-matter",
+    "title": "Dark Matter",
+    "author": "Blake Crouch",
+    "chapters": []
+  },
+  {
+    "id": "hunger-games",
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "chapters": []
+  },
+  {
+    "id": "skyward",
+    "title": "Skyward",
+    "author": "Brandon Sanderson",
+    "chapters": []
+  },
+  {
+    "id": "project-hail-mary",
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "chapters": []
+  },
+  {
+    "id": "flowers-for-algernon",
+    "title": "Flowers for Algernon",
+    "author": "Daniel Keyes",
+    "chapters": []
+  },
+  {
+    "id": "i-robot",
+    "title": "I, Robot",
+    "author": "Isaac Asimov",
+    "chapters": []
+  },
+  {
+    "id": "speaker-for-the-dead",
+    "title": "Speaker for the Dead",
+    "author": "Orson Scott Card",
+    "chapters": []
+  },
+  {
+    "id": "animal-farm",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "chapters": [
+      {
+        "title": "Chapter I",
+        "words": 2683,
+        "path": "books/animal-farm/001.html.enc",
+        "v": "d4ed574c7988"
+      },
+      {
+        "title": "Chapter II",
+        "words": 2553,
+        "path": "books/animal-farm/002.html.enc",
+        "v": "59ec8d8c0e12"
+      },
+      {
+        "title": "Chapter III",
+        "words": 2283,
+        "path": "books/animal-farm/003.html.enc",
+        "v": "9031af6107cd"
+      },
+      {
+        "title": "Chapter IV",
+        "words": 1756,
+        "path": "books/animal-farm/004.html.enc",
+        "v": "c2a5fe5cd8ac"
+      },
+      {
+        "title": "Chapter V",
+        "words": 3148,
+        "path": "books/animal-farm/005.html.enc",
+        "v": "d6c12fa350a9"
+      },
+      {
+        "title": "Chapter VI",
+        "words": 2835,
+        "path": "books/animal-farm/006.html.enc",
+        "v": "50fc3a6e060c"
+      },
+      {
+        "title": "Chapter VII",
+        "words": 3646,
+        "path": "books/animal-farm/007.html.enc",
+        "v": "632344ef40d0"
+      },
+      {
+        "title": "Chapter VIII",
+        "words": 4086,
+        "path": "books/animal-farm/008.html.enc",
+        "v": "1a3ea7bac739"
+      },
+      {
+        "title": "Chapter IX",
+        "words": 3656,
+        "path": "books/animal-farm/009.html.enc",
+        "v": "846a0936aeec"
+      },
+      {
+        "title": "Chapter X",
+        "words": 3357,
+        "path": "books/animal-farm/010.html.enc",
+        "v": "1a251c0ef29a"
+      }
+    ],
+    "locked": true
+  },
+  {
+    "id": "1984",
+    "title": "Nineteen Eighty-Four (1984)",
+    "author": "George Orwell",
+    "chapters": [
+      {
+        "title": "Part I · 1",
+        "words": 6229,
+        "path": "books/1984/001.html.enc",
+        "v": "15413a693f4d"
+      },
+      {
+        "title": "Part I · 2",
+        "words": 2848,
+        "path": "books/1984/002.html.enc",
+        "v": "26eb91cc76bb"
+      },
+      {
+        "title": "Part I · 3",
+        "words": 2838,
+        "path": "books/1984/003.html.enc",
+        "v": "1d949d086978"
+      },
+      {
+        "title": "Part I · 4",
+        "words": 3458,
+        "path": "books/1984/004.html.enc",
+        "v": "a8f32ff74eee"
+      },
+      {
+        "title": "Part I · 5",
+        "words": 5075,
+        "path": "books/1984/005.html.enc",
+        "v": "5417f19ac47f"
+      },
+      {
+        "title": "Part I · 6",
+        "words": 1947,
+        "path": "books/1984/006.html.enc",
+        "v": "170ec03331d7"
+      },
+      {
+        "title": "Part I · 7",
+        "words": 4077,
+        "path": "books/1984/007.html.enc",
+        "v": "a5d937a7af57"
+      },
+      {
+        "title": "Part I · 8",
+        "words": 7755,
+        "path": "books/1984/008.html.enc",
+        "v": "9436c57f5815"
+      },
+      {
+        "title": "Part II · 1",
+        "words": 4108,
+        "path": "books/1984/009.html.enc",
+        "v": "9292187ff4de"
+      },
+      {
+        "title": "Part II · 2",
+        "words": 3265,
+        "path": "books/1984/010.html.enc",
+        "v": "f0e229dd427e"
+      },
+      {
+        "title": "Part II · 3",
+        "words": 3330,
+        "path": "books/1984/011.html.enc",
+        "v": "4d2e2018f203"
+      },
+      {
+        "title": "Part II · 4",
+        "words": 3583,
+        "path": "books/1984/012.html.enc",
+        "v": "d952d54dfe5a"
+      },
+      {
+        "title": "Part II · 5",
+        "words": 3212,
+        "path": "books/1984/013.html.enc",
+        "v": "fee80a3de972"
+      },
+      {
+        "title": "Part II · 6",
+        "words": 977,
+        "path": "books/1984/014.html.enc",
+        "v": "b02c86f41eaa"
+      },
+      {
+        "title": "Part II · 7",
+        "words": 2595,
+        "path": "books/1984/015.html.enc",
+        "v": "7200f24d3faa"
+      },
+      {
+        "title": "Part II · 8",
+        "words": 3819,
+        "path": "books/1984/016.html.enc",
+        "v": "cc8fc644faaa"
+      },
+      {
+        "title": "Part II · 9",
+        "words": 13261,
+        "path": "books/1984/017.html.enc",
+        "v": "a43c148756a6"
+      },
+      {
+        "title": "Part II · 10",
+        "words": 2295,
+        "path": "books/1984/018.html.enc",
+        "v": "91fa143ad209"
+      },
+      {
+        "title": "Part III · 1",
+        "words": 4743,
+        "path": "books/1984/019.html.enc",
+        "v": "d70d6327ec89"
+      },
+      {
+        "title": "Part III · 2",
+        "words": 6925,
+        "path": "books/1984/020.html.enc",
+        "v": "02a321f70e66"
+      },
+      {
+        "title": "Part III · 3",
+        "words": 4566,
+        "path": "books/1984/021.html.enc",
+        "v": "2b8e275efc7b"
+      },
+      {
+        "title": "Part III · 4",
+        "words": 2793,
+        "path": "books/1984/022.html.enc",
+        "v": "9c99f47d133f"
+      },
+      {
+        "title": "Part III · 5",
+        "words": 1573,
+        "path": "books/1984/023.html.enc",
+        "v": "f4f8358e8df8"
+      },
+      {
+        "title": "Part III · 6",
+        "words": 3678,
+        "path": "books/1984/024.html.enc",
+        "v": "1982e0957f75"
+      },
+      {
+        "title": "The Principles of Newspeak",
+        "words": 4356,
+        "path": "books/1984/025.html.enc",
+        "v": "1d7fe86c8d3f"
+      }
+    ],
+    "locked": true
+  },
+  {
+    "id": "the-time-machine",
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "chapters": [
+      {
+        "title": "I",
+        "words": 3010,
+        "path": "books/the-time-machine/001.html",
+        "v": "2e70182a863c"
+      },
+      {
+        "title": "II",
+        "words": 1987,
+        "path": "books/the-time-machine/002.html",
+        "v": "f5eb4f71f1d9"
+      },
+      {
+        "title": "III",
+        "words": 2085,
+        "path": "books/the-time-machine/003.html",
+        "v": "190e4ba2b13d"
+      },
+      {
+        "title": "IV",
+        "words": 3832,
+        "path": "books/the-time-machine/004.html",
+        "v": "f9e15a1da86b"
+      },
+      {
+        "title": "V",
+        "words": 6482,
+        "path": "books/the-time-machine/005.html",
+        "v": "0dd7d49f5fdb"
+      },
+      {
+        "title": "VI",
+        "words": 2155,
+        "path": "books/the-time-machine/006.html",
+        "v": "b663e2675010"
+      },
+      {
+        "title": "VII",
+        "words": 2521,
+        "path": "books/the-time-machine/007.html",
+        "v": "f56d0f0ea694"
+      },
+      {
+        "title": "VIII",
+        "words": 2439,
+        "path": "books/the-time-machine/008.html",
+        "v": "e81c14628ff8"
+      },
+      {
+        "title": "IX",
+        "words": 2637,
+        "path": "books/the-time-machine/009.html",
+        "v": "56f2ede940e9"
+      },
+      {
+        "title": "X",
+        "words": 1066,
+        "path": "books/the-time-machine/010.html",
+        "v": "6aee25f62e22"
+      },
+      {
+        "title": "XI",
+        "words": 1900,
+        "path": "books/the-time-machine/011.html",
+        "v": "848d46a15115"
+      },
+      {
+        "title": "XII",
+        "words": 1872,
+        "path": "books/the-time-machine/012.html",
+        "v": "51c13a0f46b4"
+      },
+      {
+        "title": "Epilogue",
+        "words": 277,
+        "path": "books/the-time-machine/013.html",
+        "v": "ef923465c8bb"
+      }
+    ],
+    "locked": false
+  }
+]

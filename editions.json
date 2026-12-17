@@ -1,0 +1,86 @@
+{
+  "enders-game": {
+    "expected": 15,
+    "rebuilt": true
+  },
+  "the-time-machine": {
+    "expected": 13,
+    "public": true
+  },
+  "animal-farm": {
+    "include": [
+      "0100011h_split_002.html",
+      "0100011h_split_003.html",
+      "0100011h_split_004.html",
+      "0100011h_split_005.html",
+      "0100011h_split_006.html",
+      "0100011h_split_007.html",
+      "0100011h_split_008.html",
+      "0100011h_split_009.html",
+      "0100011h_split_010.html",
+      "0100011h_split_011.html"
+    ],
+    "expected": 10
+  },
+  "1984": {
+    "include": [
+      "0100021h_split_003.html",
+      "0100021h_split_004.html",
+      "0100021h_split_005.html",
+      "0100021h_split_006.html",
+      "0100021h_split_007.html",
+      "0100021h_split_008.html",
+      "0100021h_split_009.html",
+      "0100021h_split_010.html",
+      "0100021h_split_012.html",
+      "0100021h_split_013.html",
+      "0100021h_split_014.html",
+      "0100021h_split_015.html",
+      "0100021h_split_016.html",
+      "0100021h_split_017.html",
+      "0100021h_split_018.html",
+      "0100021h_split_019.html",
+      "0100021h_split_020.html",
+      "0100021h_split_022.html",
+      "0100021h_split_023.html",
+      "0100021h_split_024.html",
+      "0100021h_split_025.html",
+      "0100021h_split_026.html",
+      "0100021h_split_027.html",
+      "0100021h_split_028.html"
+    ],
+    "titles": {
+      "0100021h_split_003.html": "Part I · 1",
+      "0100021h_split_004.html": "Part I · 2",
+      "0100021h_split_005.html": "Part I · 3",
+      "0100021h_split_006.html": "Part I · 4",
+      "0100021h_split_007.html": "Part I · 5",
+      "0100021h_split_008.html": "Part I · 6",
+      "0100021h_split_009.html": "Part I · 7",
+      "0100021h_split_010.html": "Part I · 8",
+      "0100021h_split_012.html": "Part II · 1",
+      "0100021h_split_013.html": "Part II · 2",
+      "0100021h_split_014.html": "Part II · 3",
+      "0100021h_split_015.html": "Part II · 4",
+      "0100021h_split_016.html": "Part II · 5",
+      "0100021h_split_017.html": "Part II · 6",
+      "0100021h_split_018.html": "Part II · 7",
+      "0100021h_split_019.html": "Part II · 8",
+      "0100021h_split_020.html": "Part II · 9",
+      "0100021h_split_022.html": "Part III · 1",
+      "0100021h_split_023.html": "Part III · 2",
+      "0100021h_split_024.html": "Part III · 3",
+      "0100021h_split_025.html": "Part III · 4",
+      "0100021h_split_026.html": "Part III · 5",
+      "0100021h_split_027.html": "Part III · 6",
+      "0100021h_split_028.html": "The Principles of Newspeak"
+    },
+    "expected": 25,
+    "split": {
+      "0100021h_split_020.html": {
+        "before": "When he woke it was with the sensation",
+        "title": "Part II · 10"
+      }
+    }
+  }
+}

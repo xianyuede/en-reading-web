@@ -1,0 +1,9 @@
+raw/*
+!raw/.gitkeep
+.private/
+.review/
+.venv/
+__pycache__/
+.DS_Store
+*.epub
+.env*
