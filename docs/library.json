@@ -7,95 +7,95 @@
       {
         "title": "Third",
         "words": 2123,
-        "path": "books/enders-game/001.html.enc",
-        "v": "0091dc4165bf"
+        "path": "books/enders-game/001.html",
+        "v": "e418b3c8b96d"
       },
       {
         "title": "Peter",
         "words": 2026,
-        "path": "books/enders-game/002.html.enc",
-        "v": "5a182d5eb263"
+        "path": "books/enders-game/002.html",
+        "v": "ac84c394bbab"
       },
       {
         "title": "Graff",
         "words": 3194,
-        "path": "books/enders-game/003.html.enc",
-        "v": "3854fcf4b1ac"
+        "path": "books/enders-game/003.html",
+        "v": "8cb5ef038e50"
       },
       {
         "title": "Launch",
         "words": 3197,
-        "path": "books/enders-game/004.html.enc",
-        "v": "86afebc97ca0"
+        "path": "books/enders-game/004.html",
+        "v": "7a31a2cd796e"
       },
       {
         "title": "Games",
         "words": 5124,
-        "path": "books/enders-game/005.html.enc",
-        "v": "16ce50cc8557"
+        "path": "books/enders-game/005.html",
+        "v": "c7daa3afadf1"
       },
       {
         "title": "The Giant’s Drink",
         "words": 3641,
-        "path": "books/enders-game/006.html.enc",
-        "v": "e35c1c2d06d0"
+        "path": "books/enders-game/006.html",
+        "v": "5f4c266a3a46"
       },
       {
         "title": "Salamander",
         "words": 9883,
-        "path": "books/enders-game/007.html.enc",
-        "v": "674c52bdbd6b"
+        "path": "books/enders-game/007.html",
+        "v": "55dff2cd8f75"
       },
       {
         "title": "Rat",
         "words": 6927,
-        "path": "books/enders-game/008.html.enc",
-        "v": "cd32458585be"
+        "path": "books/enders-game/008.html",
+        "v": "075fb215bc41"
       },
       {
         "title": "Locke and Demosthenes",
         "words": 10756,
-        "path": "books/enders-game/009.html.enc",
-        "v": "45226870c3b3"
+        "path": "books/enders-game/009.html",
+        "v": "35382c94e661"
       },
       {
         "title": "Dragon",
         "words": 5826,
-        "path": "books/enders-game/010.html.enc",
-        "v": "b1afa91e6065"
+        "path": "books/enders-game/010.html",
+        "v": "ff4764b42396"
       },
       {
         "title": "Veni Vidi Vici",
         "words": 8402,
-        "path": "books/enders-game/011.html.enc",
-        "v": "9962248fd7d3"
+        "path": "books/enders-game/011.html",
+        "v": "8df6d466cd5a"
       },
       {
         "title": "Bonzo",
         "words": 8588,
-        "path": "books/enders-game/012.html.enc",
-        "v": "5599a9ab3708"
+        "path": "books/enders-game/012.html",
+        "v": "010c685fdfd0"
       },
       {
         "title": "Valentine",
         "words": 8614,
-        "path": "books/enders-game/013.html.enc",
-        "v": "178aa50f24fc"
+        "path": "books/enders-game/013.html",
+        "v": "753793ee0822"
       },
       {
         "title": "Ender’s Teacher",
         "words": 16248,
-        "path": "books/enders-game/014.html.enc",
-        "v": "e16c57b955bc"
+        "path": "books/enders-game/014.html",
+        "v": "216e56c2e563"
       },
       {
         "title": "Speaker for the Dead",
         "words": 6214,
-        "path": "books/enders-game/015.html.enc",
-        "v": "e7a673f1d33d"
+        "path": "books/enders-game/015.html",
+        "v": "1efb8d84626b"
       }
     ],
-    "locked": true
+    "locked": false
   },
   {
     "id": "enders-shadow",
@@ -153,65 +153,65 @@
       {
         "title": "Chapter I",
         "words": 2683,
-        "path": "books/animal-farm/001.html.enc",
-        "v": "d4ed574c7988"
+        "path": "books/animal-farm/001.html",
+        "v": "4a36ec0818ab"
       },
       {
         "title": "Chapter II",
         "words": 2553,
-        "path": "books/animal-farm/002.html.enc",
-        "v": "59ec8d8c0e12"
+        "path": "books/animal-farm/002.html",
+        "v": "1cbc1f6ea041"
       },
       {
         "title": "Chapter III",
         "words": 2283,
-        "path": "books/animal-farm/003.html.enc",
-        "v": "9031af6107cd"
+        "path": "books/animal-farm/003.html",
+        "v": "eb9062f3b3a8"
       },
       {
         "title": "Chapter IV",
         "words": 1756,
-        "path": "books/animal-farm/004.html.enc",
-        "v": "c2a5fe5cd8ac"
+        "path": "books/animal-farm/004.html",
+        "v": "697d151ef1f1"
       },
       {
         "title": "Chapter V",
         "words": 3148,
-        "path": "books/animal-farm/005.html.enc",
-        "v": "d6c12fa350a9"
+        "path": "books/animal-farm/005.html",
+        "v": "d21b0d60595f"
       },
       {
         "title": "Chapter VI",
         "words": 2835,
-        "path": "books/animal-farm/006.html.enc",
-        "v": "50fc3a6e060c"
+        "path": "books/animal-farm/006.html",
+        "v": "5045d86f42bc"
       },
       {
         "title": "Chapter VII",
         "words": 3646,
-        "path": "books/animal-farm/007.html.enc",
-        "v": "632344ef40d0"
+        "path": "books/animal-farm/007.html",
+        "v": "7ab5b8a8a53c"
       },
       {
         "title": "Chapter VIII",
         "words": 4086,
-        "path": "books/animal-farm/008.html.enc",
-        "v": "1a3ea7bac739"
+        "path": "books/animal-farm/008.html",
+        "v": "82fc86d5a728"
       },
       {
         "title": "Chapter IX",
         "words": 3656,
-        "path": "books/animal-farm/009.html.enc",
-        "v": "846a0936aeec"
+        "path": "books/animal-farm/009.html",
+        "v": "8d32f89fbe09"
       },
       {
         "title": "Chapter X",
         "words": 3357,
-        "path": "books/animal-farm/010.html.enc",
-        "v": "1a251c0ef29a"
+        "path": "books/animal-farm/010.html",
+        "v": "bbcdc5ccb9ee"
       }
     ],
-    "locked": true
+    "locked": false
   },
   {
     "id": "1984",
@@ -221,155 +221,155 @@
       {
         "title": "Part I · 1",
         "words": 6229,
-        "path": "books/1984/001.html.enc",
-        "v": "15413a693f4d"
+        "path": "books/1984/001.html",
+        "v": "41cc0342f6da"
       },
       {
         "title": "Part I · 2",
         "words": 2848,
-        "path": "books/1984/002.html.enc",
-        "v": "26eb91cc76bb"
+        "path": "books/1984/002.html",
+        "v": "1e4f3b3329dd"
       },
       {
         "title": "Part I · 3",
         "words": 2838,
-        "path": "books/1984/003.html.enc",
-        "v": "1d949d086978"
+        "path": "books/1984/003.html",
+        "v": "291b169e88b0"
       },
       {
         "title": "Part I · 4",
         "words": 3458,
-        "path": "books/1984/004.html.enc",
-        "v": "a8f32ff74eee"
+        "path": "books/1984/004.html",
+        "v": "7d8d8153f035"
       },
       {
         "title": "Part I · 5",
         "words": 5075,
-        "path": "books/1984/005.html.enc",
-        "v": "5417f19ac47f"
+        "path": "books/1984/005.html",
+        "v": "126a02e291e5"
       },
       {
         "title": "Part I · 6",
         "words": 1947,
-        "path": "books/1984/006.html.enc",
-        "v": "170ec03331d7"
+        "path": "books/1984/006.html",
+        "v": "39af272b5a1c"
       },
       {
         "title": "Part I · 7",
         "words": 4077,
-        "path": "books/1984/007.html.enc",
-        "v": "a5d937a7af57"
+        "path": "books/1984/007.html",
+        "v": "63c2beb5ab69"
       },
       {
         "title": "Part I · 8",
         "words": 7755,
-        "path": "books/1984/008.html.enc",
-        "v": "9436c57f5815"
+        "path": "books/1984/008.html",
+        "v": "e816ad55a226"
       },
       {
         "title": "Part II · 1",
         "words": 4108,
-        "path": "books/1984/009.html.enc",
-        "v": "9292187ff4de"
+        "path": "books/1984/009.html",
+        "v": "a1bd486cb41a"
       },
       {
         "title": "Part II · 2",
         "words": 3265,
-        "path": "books/1984/010.html.enc",
-        "v": "f0e229dd427e"
+        "path": "books/1984/010.html",
+        "v": "0768993ffd73"
       },
       {
         "title": "Part II · 3",
         "words": 3330,
-        "path": "books/1984/011.html.enc",
-        "v": "4d2e2018f203"
+        "path": "books/1984/011.html",
+        "v": "aceef575439f"
       },
       {
         "title": "Part II · 4",
         "words": 3583,
-        "path": "books/1984/012.html.enc",
-        "v": "d952d54dfe5a"
+        "path": "books/1984/012.html",
+        "v": "15f04f358bb5"
       },
       {
         "title": "Part II · 5",
         "words": 3212,
-        "path": "books/1984/013.html.enc",
-        "v": "fee80a3de972"
+        "path": "books/1984/013.html",
+        "v": "df714734654f"
       },
       {
         "title": "Part II · 6",
         "words": 977,
-        "path": "books/1984/014.html.enc",
-        "v": "b02c86f41eaa"
+        "path": "books/1984/014.html",
+        "v": "aac60f748a35"
       },
       {
         "title": "Part II · 7",
         "words": 2595,
-        "path": "books/1984/015.html.enc",
-        "v": "7200f24d3faa"
+        "path": "books/1984/015.html",
+        "v": "f2d0b5acbff6"
       },
       {
         "title": "Part II · 8",
         "words": 3819,
-        "path": "books/1984/016.html.enc",
-        "v": "cc8fc644faaa"
+        "path": "books/1984/016.html",
+        "v": "f32448c492e6"
       },
       {
         "title": "Part II · 9",
         "words": 13261,
-        "path": "books/1984/017.html.enc",
-        "v": "a43c148756a6"
+        "path": "books/1984/017.html",
+        "v": "3c58a601b3fa"
       },
       {
         "title": "Part II · 10",
         "words": 2295,
-        "path": "books/1984/018.html.enc",
-        "v": "91fa143ad209"
+        "path": "books/1984/018.html",
+        "v": "612514132f6b"
       },
       {
         "title": "Part III · 1",
         "words": 4743,
-        "path": "books/1984/019.html.enc",
-        "v": "d70d6327ec89"
+        "path": "books/1984/019.html",
+        "v": "9ad9d21c155c"
       },
       {
         "title": "Part III · 2",
         "words": 6925,
-        "path": "books/1984/020.html.enc",
-        "v": "02a321f70e66"
+        "path": "books/1984/020.html",
+        "v": "b905291e41f7"
       },
       {
         "title": "Part III · 3",
         "words": 4566,
-        "path": "books/1984/021.html.enc",
-        "v": "2b8e275efc7b"
+        "path": "books/1984/021.html",
+        "v": "8008a959441e"
       },
       {
         "title": "Part III · 4",
         "words": 2793,
-        "path": "books/1984/022.html.enc",
-        "v": "9c99f47d133f"
+        "path": "books/1984/022.html",
+        "v": "43f9f6aeaa38"
       },
       {
         "title": "Part III · 5",
         "words": 1573,
-        "path": "books/1984/023.html.enc",
-        "v": "f4f8358e8df8"
+        "path": "books/1984/023.html",
+        "v": "a6ea7b548137"
       },
       {
         "title": "Part III · 6",
         "words": 3678,
-        "path": "books/1984/024.html.enc",
-        "v": "1982e0957f75"
+        "path": "books/1984/024.html",
+        "v": "446e784adba9"
       },
       {
         "title": "The Principles of Newspeak",
         "words": 4356,
-        "path": "books/1984/025.html.enc",
-        "v": "1d7fe86c8d3f"
+        "path": "books/1984/025.html",
+        "v": "160a7dd517b3"
       }
     ],
-    "locked": true
+    "locked": false
   },
   {
     "id": "the-time-machine",

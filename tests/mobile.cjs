@@ -1,7 +1,8 @@
 const { chromium } = require('playwright')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
-const key=fs.readFileSync('.private/library.key','utf8').trim()
+const locked=JSON.parse(fs.readFileSync('publishing.json','utf8')).encrypt
+const key=locked?fs.readFileSync('.private/library.key','utf8').trim():'[unused]'
 const url=process.argv[2] || 'http://127.0.0.1:8742/'
 ;(async()=>{
  const browser=await chromium.launch({channel:'chrome',headless:true})
@@ -18,12 +19,14 @@ const url=process.argv[2] || 'http://127.0.0.1:8742/'
  await show('.hero')
  await snap('shelf')
  await click('.hero')
- await show('#unlock')
- await p.fill('#unlock input','bad')
- await click('#unlock button')
- await show('#unlock input')
- await p.fill('#unlock input',key)
- await click('#unlock button')
+ if (locked) {
+  await show('#unlock')
+  await p.fill('#unlock input','bad')
+  await click('#unlock button')
+  await show('#unlock input')
+  await p.fill('#unlock input',key)
+  await click('#unlock button')
+ }
  await show('article p')
  assert.equal(await p.locator('article').count(),15)
  assert.equal(await p.locator('#pages img,#pages iframe,#pages svg,#pages script').count(),0)
@@ -44,7 +47,26 @@ const url=process.argv[2] || 'http://127.0.0.1:8742/'
  assert.equal(after.item,before.item)
  assert.equal(after.ch,6)
  await click('#bar .aa')
- await click('[data-theme-name=night]')
+ for (const theme of ['paper','midnight','night']) {
+  await click('[data-theme-name='+theme+']')
+  let last=256
+  for(let n=0;n<5;n++) {
+   await click('[data-tone="'+n+'"]')
+   const brightness=await p.locator('article p').first().evaluate(el=>getComputedStyle(el).color.match(/\d+/g).map(Number).reduce((a,b)=>a+b,0)/3)
+   assert(brightness < last)
+   last=brightness
+   assert.equal(await p.locator('[data-tone][aria-pressed=true]').count(),1)
+  }
+ }
+ await p.locator('[data-pref=size]').press('Home')
+ assert.equal(await p.locator('article p').first().evaluate(el=>getComputedStyle(el).fontSize),'13px')
+ await snap('preferences')
+ await click('[data-action=close]')
+ await p.reload()
+ await show('article p')
+ assert.equal(await p.locator('article p').first().evaluate(el=>getComputedStyle(el).fontSize),'13px')
+ assert.equal(await p.locator('article p').first().evaluate(el=>getComputedStyle(el).color),'rgb(119, 117, 112)')
+ await click('#bar .aa')
  await p.locator('[data-pref=size]').press('ArrowRight')
  await click('[data-action=close]')
  assert.equal((await progress('enders-game')).item,before.item)
@@ -85,10 +107,17 @@ const url=process.argv[2] || 'http://127.0.0.1:8742/'
  assert(await p.evaluate(()=>document.documentElement.scrollWidth===innerWidth))
  await p.evaluate(()=>localStorage.clear())
  await p.goto('about:blank')
- await p.goto(url+'#unlock='+key)
- await show('article p')
- assert(!p.url().includes(key))
+ if(locked) {
+  await p.goto(url+'#unlock='+key)
+  await show('article p')
+  assert(!p.url().includes(key))
+ } else {
+  await p.goto(url+'#book/enders-game')
+  await show('article p')
+  assert.equal(await p.locator('#unlock').count(),0)
+  assert.equal(await p.evaluate(()=>localStorage.getItem('enr:key')),null)
+ }
  assert.deepEqual(errors,[])
- console.log('PASS: unlock, content, anchors, font resize, chapter nav, order, theme, multi-book, immersive mode, 320px, activation')
+ console.log('PASS: access after storage clear, five tones across all themes, 13px, content, anchors, font resize, chapter nav, order, theme, multi-book, immersive mode, 320px, activation')
  }finally{await browser.close()}
 })().catch(e=>{console.error(String(e).replaceAll(key,'[private]'));process.exitCode=1})

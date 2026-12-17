@@ -52,10 +52,10 @@ details[open] summary:after{content:'−'}
 #bar{display:flex;align-items:center;position:fixed;inset:0 0 auto;z-index:1;padding:calc(6px + env(safe-area-inset-top)) 6px 6px;background:var(--bg);border-bottom:1px solid var(--line);transition:transform .22s}
 #bar.hide{transform:translateY(-105%)}
 #chapter{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left;color:var(--sub);letter-spacing:.035em;padding:0 6px}
-#pages{margin:auto;width:min(calc(100% - 2 * var(--edge)),var(--width));font:var(--size)/var(--leading) var(--face);overflow-wrap:anywhere}
+#pages{color:var(--reading-ink,var(--text));margin:auto;width:min(calc(100% - 2 * var(--edge)),var(--width));font:var(--size)/var(--leading) var(--face);overflow-wrap:anywhere}
 article{padding-top:max(84px,calc(58px + env(safe-area-inset-top)));display:flow-root}
 article header{text-align:center;margin:1em 0 2.1em}
-article .label{font-size:12px;letter-spacing:.18em}
+article .label{color:color-mix(in srgb,var(--mint) var(--label-accent,100%),currentColor);font-size:12px;letter-spacing:.18em}
 article h2{font:normal 1.75em/1.18 var(--serif);letter-spacing:-.035em;margin-top:.38em;text-wrap:balance}
 article header:after{content:"";display:block;width:34px;height:1px;background:var(--mint);opacity:.6;margin:1.3em auto 0}
 article p{margin:0 0 var(--spacing)}
@@ -84,3 +84,12 @@ form button{background:var(--mint);color:var(--bg);width:100%;border-radius:9px;
 .themes button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
 @media(min-width:700px){dialog{margin:auto;border-radius:18px}#bar{padding-inline:max(24px,calc((100% - 820px)/2))}.wrap{padding-top:44px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+:root{--tone-0:var(--text);--tone-1:#c4cdc8;--tone-2:#a9b1ad;--tone-3:#909693;--tone-4:#777d7a}
+:root[data-theme=night]{--tone-1:#b7b3ac;--tone-2:#a39f99;--tone-3:#8d8b86;--tone-4:#777570}
+:root[data-theme=midnight]{--tone-1:#a8aeb7;--tone-2:#959ba4;--tone-3:#82878f;--tone-4:#70757c}
+.toneRow{border-bottom:1px solid var(--line);padding:10px 0 12px;font-size:15px}
+#toneLabel{font-size:13px;color:var(--sub)}
+.tones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:8px}
+.tones button{background:var(--bg);font:21px var(--face);border:1px solid var(--line);border-radius:9px}
+.tones button[aria-pressed=true]{border-color:var(--mint);box-shadow:inset 0 -2px var(--mint)}

@@ -10,7 +10,8 @@ function save(name, value) {
   catch { error('Storage unavailable. Allow site data to save progress.') }
 }
 const esc = text => String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const settings = Object.assign({theme:'paper', size:21, leading:1.75, spacing:0.8, edge:22, width:680, face:'Serif'},get('settings'))
+const settings = Object.assign({theme:'paper', tone:0, size:21, leading:1.75, spacing:0.8, edge:22, width:680, face:'Serif'},get('settings'))
+const tones = ['Original','Soft','Muted','Gray','Dim']
 const fonts = {Serif:'var(--serif)', Sans:'system-ui, sans-serif', Mono:'var(--mono)'}
 const themes = {paper:'#0d1411', night:'#151515', midnight:'#0b0d10'}
 const chapterName = (c,i) => /^(Chapter |[IVX]+$|Part )/.test(c.title) ? c.title : 'Ch. '+number(i)+' · '+c.title
@@ -27,6 +28,8 @@ function error(msg) {
 }
 function apply() {
   root.dataset.theme = settings.theme
+  root.style.setProperty('--reading-ink','var(--tone-'+settings.tone+',var(--text))')
+  root.style.setProperty('--label-accent',settings.tone===0?'100%':'12%')
   document.querySelector('meta[name="theme-color"]').content = themes[settings.theme]
   for (const k of ['edge','width','size']) root.style.setProperty('--'+k,settings[k]+'px')
   root.style.setProperty('--face',fonts[settings.face])
@@ -67,11 +70,12 @@ function modal(heading,content) {
 function appearance() {
   const choices = Object.keys(themes).map(k=>'<button style="--swatch:'+themes[k]+'" data-theme-name="'+k+'" aria-pressed="'+(settings.theme===k)+'">'+k[0].toUpperCase()+k.slice(1)+'</button>').join('')
   let body = '<div class="themes">'+choices+'</div><label class="row flex">Font<select data-pref="face">'+Object.keys(fonts).map(f=>'<option '+(f===settings.face?'selected':'')+'>'+f+'</option>').join('')+'</select></label>'
-  for (const [k,label,min,max,step] of [['size','Size',15,34,1],['leading','Line height',1.3,2.3,.05],['spacing','Paragraphs',0,1.6,.1],['edge','Margins',12,42,2],['width','Max width',460,880,20]]) {
+  body+='<div class="toneRow"><div class="flex"><span>Text color</span><output id="toneLabel">'+tones[settings.tone]+'</output></div><div class="tones" role="group" aria-label="Text color">'+tones.map((name,i)=>'<button data-tone="'+i+'" aria-label="'+name+'" aria-pressed="'+(settings.tone===i)+'" style="color:var(--tone-'+i+')">Aa</button>').join('')+'</div></div>'
+  for (const [k,label,min,max,step] of [['size','Size',13,34,1],['leading','Line height',1.3,2.3,.05],['spacing','Paragraphs',0,1.6,.1],['edge','Margins',12,42,2],['width','Max width',460,880,20]]) {
     body+='<label class="row flex"><span>'+label+'</span><output>'+settings[k]+'</output><input data-pref="'+k+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+settings[k]+'"></label>'
   }
   body+='<p class="note" lang="zh">Paper 为森林绿。轻触正文可显示或隐藏工具栏，长按文字可查词。</p>'
-  if (get('key')) body+='<button class="textBtn" data-action="lock">Lock private books</button>'
+  if (books.some(b=>b.locked) && get('key')) body+='<button class="textBtn" data-action="lock">Lock private books</button>'
   modal('Reading settings',body)
 }
 function edit(k,value) {
@@ -229,6 +233,12 @@ document.addEventListener('click',async e=>{
   const d=btn.dataset
   if(d.book) return openBook(byID(d.book))
   if(d.themeName) { edit('theme',d.themeName); return appearance() }
+  if(d.tone!=null) {
+    edit('tone',Number(d.tone))
+    $('toneLabel').value=tones[settings.tone]
+    for(const item of $('panel').querySelectorAll('[data-tone]')) item.setAttribute('aria-pressed',item===btn)
+    return
+  }
   if(d.move) {
     const i=+d.from,j=i+Number(d.move)
     ;[sorting[i],sorting[j]]=[sorting[j],sorting[i]]

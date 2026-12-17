@@ -7,3 +7,6 @@ __pycache__/
 .DS_Store
 *.epub
 .env*
+!raw/new/
+raw/new/*
+!raw/new/.gitkeep

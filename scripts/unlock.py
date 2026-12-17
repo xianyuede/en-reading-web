@@ -4,7 +4,7 @@ import sys,html,os
 import qrcode
 from qrcode.image.svg import SvgPathImage
 from build import PRIVATE
-base=sys.argv[1] if len(sys.argv)>1 else 'https://xianyuede.github.io/en-reading-web/'
+base=sys.argv[1] if len(sys.argv)>1 else 'https://en.xianyue.blog/'
 key=(PRIVATE/'library.key').read_text().strip()
 url=base+'#unlock='+key
 qr=qrcode.make(url,image_factory=SvgPathImage,box_size=6,border=5).to_string().decode()

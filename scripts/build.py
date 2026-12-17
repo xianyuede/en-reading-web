@@ -135,7 +135,7 @@ def encrypt(dest,data,secret):
     nonce=os.urandom(12)
     dest.write_bytes(nonce+aes.encrypt(nonce,data,aad))
 
-def build():
+def build(incoming=()):
     REVIEW.mkdir(exist_ok=True)
     entries=[line.split('|') for line in (ROOT/'catalog.txt').read_text().splitlines() if line and not line.startswith('#')]
     rules=json.loads((ROOT/'editions.json').read_text())
@@ -143,20 +143,24 @@ def build():
     assert len(ids)==len(set(ids)) and all(re.fullmatch('[a-z0-9-]+',i) for i in ids)
     files={rules.get(i,{}).get('file',i+'.epub'):i for i in ids}
     assert len(files)==len(ids)
-    extra=[f.name for f in RAW.rglob('*') if f.suffix.lower()=='.epub' and f.relative_to(RAW).as_posix() not in files]
+    pending={p.name:p for p in incoming}
+    extra=[f.name for f in RAW.rglob('*') if f.suffix.lower()=='.epub' and 'new'!=f.relative_to(RAW).parts[0] and f.relative_to(RAW).as_posix() not in files]
+    extra.extend(set(pending)-set(files))
     if extra:
         raise ValueError('Map new EPUBs in catalog.txt / editions.json: '+str(extra))
+    protect=json.loads((ROOT/'publishing.json').read_text())['encrypt']
+    assert type(protect) is bool
     plan=[]
     rows=[]
     expected=set()
     for pos,(slug,en,cn,author,level,tags,desc) in enumerate(entries,1):
         rule=rules.get(slug,{})
         file=rule.get('file',slug+'.epub')
-        src=RAW/file
+        src=pending.get(file,RAW/file)
         status='缺'
         record=dict(id=slug,title=en,author=author,chapters=[])
         if src.is_file():
-            secret=key() if not rule.get('public') else None
+            secret=key() if protect and not rule.get('public') else None
             record['locked']=bool(secret)
             chapters,skipped=parse(src,rule)
             folder=SITE/'books'/slug
@@ -164,7 +168,7 @@ def build():
             summary=[src.name, 'Skipped: '+', '.join(skipped)]
             for idx,(name,title,raw,count,paras) in enumerate(chapters,1):
                 dest=folder/(f'{idx:03}.html'+('.enc' if secret else ''))
-                data=raw.encode()
+                data=raw.rstrip().encode()
                 if secret:
                     encrypt(dest,data,secret)
                 else:
@@ -186,7 +190,7 @@ def build():
 
 本地 raw 已收录 **{sum(bool(r['chapters']) for r in plan)}** 本，共登记 **{len(entries)}** 本。前 9 本为主计划，其他为系列补充、备选和样书。难度为主观估计，1 最易、5 最难。＊为暂译。原始文件仅保存在本地。
 
-更新 catalog.txt 和 raw 后运行 `python scripts/build.py` 重新生成。书源与版本见 [sources.md](sources.md)。
+新增 EPUB 放入 `raw/new/`，核验后归档至 `raw/`。本表由脚本生成。书源与版本见 [sources.md](sources.md)。
 
 | # | 英文名 | 中文名 | raw 状态 | 难度 | 标签 | 概述 | 本地文件 |
 |---|---|---|---|---|---|---|---|
